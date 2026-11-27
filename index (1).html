@@ -1,0 +1,1626 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KOE LABS · 模型 05: THE 1-HOUR DEEP WORK 每天清晨 1 小时深度工作与高杠杆协议 | Dan Koe × 梭哈.AI (@SUOHA_AI)</title>
+    <meta name="description" content="KOE LABS 思想模型实验室·模型05。100% 还原 Dan Koe 万字长文《The deep work routine that changed my life (1 hour every morning)》，12 道题对应原文四大章节，查清反杠杆雇员思维，定制每天清晨 1 小时行动协议并生成 1080P 全景海报。">
+    <meta property="og:title" content="KOE LABS · 模型 05: THE 1-HOUR DEEP WORK 每天清晨 1 小时深度工作诊断">
+    <meta property="og:description" content="Dan Koe：如果你每天能花 8 小时实现别人的梦想，你就能每天花 1 小时实现自己的。12 题查清你是否困在假忙碌与反杠杆思维里。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://zxyisgreat.github.io/deep-work/">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:creator" content="@SUOHA_AI">
+    <style>
+        :root {
+            --bg-ivory: #FAF7F0;
+            --bg-wheat: #F3EAD6;
+            --bg-topbar: #EFE7D2;
+            --ink-primary: #141311;
+            --ink-secondary: #4A453D;
+            --ink-muted: #7E766A;
+            --border-grid: #DFD5BE;
+            --border-warm: #D8C9A8;
+            --accent-navy: #1F3A5F;
+            --accent-navy-hover: #172C49;
+            --accent-slate: #2E5283;
+            --accent-gold: #8A5212;
+            --accent-forest: #1E4D36;
+            --accent-vermilion: #C84B28;
+            --surface-ice: #EEF3F8;
+            --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            border-width: 0;
+            border-style: solid;
+            border-color: var(--border-grid);
+        }
+
+        html {
+            line-height: 1.5;
+            -webkit-text-size-adjust: 100%;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            background-color: var(--bg-ivory);
+            color: var(--ink-primary);
+            font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+            background-image:
+                linear-gradient(to right, rgba(223, 213, 190, 0.35) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(223, 213, 190, 0.35) 1px, transparent 1px);
+            background-size: 32px 32px;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        blockquote, h1, h2, h3, h4, p { margin: 0; }
+        a { color: inherit; text-decoration: inherit; }
+        button {
+            font-family: inherit;
+            font-size: 100%;
+            line-height: inherit;
+            color: inherit;
+            margin: 0;
+            padding: 0;
+            background: transparent;
+            cursor: pointer;
+        }
+        img, svg, canvas { display: block; vertical-align: middle; }
+        img { max-width: 100%; height: auto; }
+        .hidden { display: none !important; }
+
+        .serif { font-family: "Songti SC", "Noto Serif SC", "Source Han Serif SC", STSong, "Times New Roman", serif; }
+        .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace; }
+
+        .lab-topbar {
+            background: var(--bg-topbar);
+            border-bottom: 1.5px solid var(--border-warm);
+            padding: 7px 1rem;
+            font-size: 12px;
+            color: var(--ink-secondary);
+            position: relative;
+            z-index: 50;
+        }
+        .lab-topbar-inner {
+            max-width: 62rem;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .lab-brand-group { display: flex; align-items: center; gap: 8px; }
+        .lab-brand-badge {
+            font-weight: 800;
+            color: var(--accent-forest);
+            letter-spacing: 0.06em;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .lab-pills-group { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+        .lab-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 4px 11px;
+            border-radius: 9999px;
+            text-decoration: none;
+            font-size: 11px;
+            background: var(--bg-ivory);
+            font-weight: 600;
+            transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+        }
+        .lab-pill:hover {
+            transform: translateY(-1px);
+            background: #FFFFFF;
+            box-shadow: 0 2px 6px rgba(20, 19, 17, 0.08);
+        }
+        .lab-pill-m1 { color: var(--ink-secondary); border: 1px solid var(--border-grid); }
+        .lab-pill-m2 { color: var(--accent-vermilion); border: 1.5px solid var(--accent-vermilion); }
+        .lab-pill-m3 { color: var(--accent-gold); border: 1.5px solid var(--accent-gold); }
+        .lab-pill-m4 { color: var(--accent-forest); border: 1.5px solid var(--accent-forest); }
+        .lab-pill-m5 {
+            background: var(--accent-navy);
+            color: #FFFFFF;
+            border: 1px solid var(--accent-navy);
+            box-shadow: 0 1px 3px rgba(31, 58, 95, 0.28);
+            font-weight: 700;
+        }
+        .lab-pill-m5:hover { background: var(--accent-navy-hover); color: #FFFFFF; }
+
+        .site-header {
+            border-bottom: 1px solid var(--border-grid);
+            background: rgba(250, 247, 240, 0.92);
+            position: sticky;
+            top: 0;
+            z-index: 40;
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+        }
+        .container-nav {
+            max-width: 56rem;
+            margin: 0 auto;
+            padding: 0.75rem 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+        .brand-logo-trigger {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            cursor: pointer;
+            transition: opacity 0.18s ease;
+        }
+        .brand-logo-trigger:hover { opacity: 0.88; }
+        .avatar-dan {
+            width: 42px;
+            height: 42px;
+            border-radius: 9999px;
+            object-fit: cover;
+            border: 2px solid var(--ink-primary);
+            flex-shrink: 0;
+        }
+        .avatar-creator {
+            width: 28px;
+            height: 28px;
+            border-radius: 9999px;
+            object-fit: cover;
+            border: 1.5px solid var(--accent-navy);
+            flex-shrink: 0;
+        }
+        .nav-actions { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
+        .pill-github {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            padding: 5px 12px;
+            border-radius: 9999px;
+            background: var(--bg-ivory);
+            border: 1px solid var(--border-grid);
+            color: var(--ink-primary);
+            font-size: 12px;
+            font-weight: 600;
+            transition: all 0.18s ease;
+        }
+        .pill-github:hover { background: #FFFFFF; border-color: var(--ink-primary); }
+        .pill-creator {
+            display: flex;
+            align-items: center;
+            gap: 0.45rem;
+            padding: 5px 12px;
+            border-radius: 9999px;
+            background: var(--bg-wheat);
+            border: 1px solid var(--border-warm);
+            color: var(--ink-primary);
+            transition: all 0.18s ease;
+        }
+        .pill-creator:hover { background: #EAE0C8; border-color: #C5B58F; }
+        .btn-nav-reset {
+            padding: 7px 13px;
+            border-radius: 9999px;
+            border: 1px solid var(--border-grid);
+            background: transparent;
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--ink-secondary);
+            transition: all 0.18s ease;
+        }
+        .btn-nav-reset:hover { background: #FFFFFF; border-color: var(--ink-secondary); color: var(--ink-primary); }
+
+        .container-main {
+            max-width: 54rem;
+            width: 100%;
+            margin: 0 auto;
+            padding: 1.5rem 1rem 3rem 1rem;
+            flex: 1;
+        }
+        .editorial-surface {
+            background-color: rgba(255, 255, 255, 0.94);
+            border: 1.5px solid var(--ink-primary);
+            border-radius: 24px;
+            padding: 2.25rem 2rem;
+            box-shadow: 0 10px 25px -5px rgba(20, 19, 17, 0.08);
+            position: relative;
+        }
+        @media (max-width: 640px) {
+            .editorial-surface { padding: 1.5rem 1.25rem; border-radius: 20px; }
+            .hero-h1 { font-size: 1.65rem !important; }
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1rem;
+        }
+        @media (max-width: 640px) {
+            .grid-2 { grid-template-columns: minmax(0, 1fr); }
+        }
+
+        .quote-anchor-box {
+            padding: 1.15rem 1.35rem;
+            border-radius: 18px;
+            background: var(--bg-ivory);
+            border: 1.5px solid var(--border-grid);
+            margin-bottom: 1.5rem;
+        }
+        .pillar-card {
+            padding: 1.1rem 1.25rem;
+            border-radius: 16px;
+            background: var(--bg-ivory);
+            border: 1.5px solid var(--border-grid);
+            transition: border-color 0.2s ease, transform 0.2s ease;
+        }
+        .pillar-card:hover { border-color: #C5B99F; transform: translateY(-1px); }
+
+        .option-tile {
+            width: 100%;
+            text-align: left;
+            background: var(--bg-ivory);
+            border: 1.5px solid var(--border-grid);
+            border-radius: 16px;
+            padding: 1.15rem 1.25rem;
+            margin-bottom: 0.85rem;
+            cursor: pointer;
+            transition: all 0.2s var(--ease-out-expo);
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 0.75rem;
+        }
+        .option-tile:hover {
+            border-color: var(--accent-navy);
+            background: #FFFFFF;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px -2px rgba(31, 58, 95, 0.12);
+        }
+        .option-tile.selected {
+            border-color: var(--accent-navy);
+            background: #FDFBF7;
+            box-shadow: 0 0 0 1.5px var(--accent-navy);
+        }
+
+        .btn-dark {
+            background-color: var(--accent-navy);
+            color: var(--bg-ivory);
+            padding: 0.95rem 2.25rem;
+            border-radius: 9999px;
+            font-size: 1.05rem;
+            font-weight: 700;
+            border: 1.5px solid var(--accent-navy);
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+        .btn-dark:hover {
+            background-color: var(--accent-navy-hover);
+            border-color: var(--accent-navy-hover);
+            transform: translateY(-1px);
+            box-shadow: 0 6px 16px rgba(31, 58, 95, 0.22);
+        }
+
+        .btn-light {
+            background-color: var(--bg-wheat);
+            color: var(--ink-primary);
+            padding: 0.85rem 1.75rem;
+            border-radius: 9999px;
+            font-size: 1rem;
+            font-weight: 600;
+            border: 1.5px solid var(--border-warm);
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.4rem;
+        }
+        .btn-light:hover { background-color: #E6D8B8; border-color: #C5B58F; }
+
+        .modal-backdrop {
+            position: fixed;
+            inset: 0;
+            z-index: 60;
+            background: rgba(20, 19, 17, 0.78);
+            backdrop-filter: blur(5px);
+            -webkit-backdrop-filter: blur(5px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
+            overflow-y: auto;
+        }
+        .modal-card {
+            background: var(--bg-ivory);
+            border: 2px solid var(--ink-primary);
+            border-radius: 20px;
+            max-width: 32rem;
+            width: 100%;
+            max-height: 90vh;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.35);
+        }
+
+        .site-footer {
+            border-top: 1.5px solid var(--border-grid);
+            background: var(--bg-ivory);
+            padding: 1.75rem 1rem;
+            font-size: 12px;
+            color: var(--ink-muted);
+            text-align: center;
+            margin-top: auto;
+        }
+
+        .toast-notification {
+            position: fixed;
+            bottom: 1.5rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(20px);
+            background: var(--ink-primary);
+            color: var(--bg-ivory);
+            padding: 0.7rem 1.35rem;
+            border-radius: 9999px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            box-shadow: 0 10px 25px rgba(20, 19, 17, 0.25);
+            border: 1px solid #3A3630;
+            z-index: 80;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.25s ease, transform 0.25s var(--ease-out-expo);
+        }
+        .toast-notification.visible {
+            opacity: 1;
+            transform: translateX(-50%) translateY(0);
+        }
+
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(12px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-in { animation: fadeUp 0.35s var(--ease-out-expo) forwards; }
+    </style>
+</head>
+<body>
+
+    <nav class="lab-topbar" aria-label="KOE LABS 模型导航">
+        <div class="lab-topbar-inner">
+            <div class="lab-brand-group">
+                <span class="mono lab-brand-badge">
+                    <span style="font-size: 13px;">🔬</span> KOE LABS · 超级个体进化实验室
+                </span>
+                <span style="color: #C5B99F;">|</span>
+                <span style="color: #7E766A; font-size: 11px;">DAN KOE 思想工程化大本营</span>
+            </div>
+            <div class="lab-pills-group">
+                <a id="link-model-01" href="https://suoha888.github.io/human-3-quiz/" target="_blank" rel="noopener" class="lab-pill lab-pill-m1">
+                    <span>模型 01</span> 《Human 3.0》心流演化
+                </a>
+                <a id="link-model-02" href="https://suoha888.github.io/human-3-quiz/anti-vision/" target="_blank" rel="noopener" class="lab-pill lab-pill-m2">
+                    <span>模型 02</span> 《The Anti-Vision》止损协议
+                </a>
+                <a id="link-model-03" href="https://suoha888.github.io/human-3-quiz/one-person-biz/" target="_blank" rel="noopener" class="lab-pill lab-pill-m3">
+                    <span>模型 03</span> 《One-Person Biz》一人公司
+                </a>
+                <a id="link-model-04" href="https://suoha888.github.io/human-3-quiz/creative-team/" target="_blank" rel="noopener" class="lab-pill lab-pill-m4">
+                    <span>模型 04</span> 《Creative Team》一人创意总监
+                </a>
+                <a id="link-model-05" href="#screen-home" onclick="resetToHome(); return false;" class="lab-pill lab-pill-m5">
+                    <span>模型 05</span> 《1-Hour Deep Work》晨间1小时 <span style="font-size: 9px; opacity: 0.9;">(当前 · 12题)</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="site-header">
+        <div class="container-nav">
+            <div id="nav-home-logo" class="brand-logo-trigger" role="button" tabindex="0" aria-label="返回首页">
+                <img id="avatar-dan-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Dan Koe" class="avatar-dan">
+                <div>
+                    <div style="display: flex; align-items: center; gap: 0.5rem;">
+                        <span class="serif" style="font-weight: 700; font-size: 1.15rem; color: #141311;">1-HOUR DEEP WORK</span>
+                        <span class="mono" style="font-size: 10px; padding: 2px 7px; border-radius: 4px; background: #F3EAD6; border: 1px solid #DFD5BE; color: #1F3A5F; font-weight: 700;">模型 05 · 12题全景</span>
+                    </div>
+                    <div style="font-size: 11px; color: #7E766A; margin-top: 2px;">原著：@thedankoe · 每天清晨 1 小时深度工作与高杠杆协议</div>
+                </div>
+            </div>
+
+            <div class="nav-actions">
+                <a id="link-github-repo" href="https://github.com/suoha888/human-3-quiz" target="_blank" rel="noopener" class="pill-github">
+                    <svg height="15" width="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"></path></svg>
+                    <span>系列开源仓 ⭐</span>
+                </a>
+
+                <a id="link-creator-x" href="https://x.com/SUOHA_AI" target="_blank" rel="noopener" class="pill-creator">
+                    <img id="avatar-suoha-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="梭哈.AI" class="avatar-creator">
+                    <div style="text-align: left;">
+                        <div class="mono" style="font-size: 9px; color: #7E766A; line-height: 1;">制作出品</div>
+                        <div style="font-size: 12px; font-weight: 700; color: #141311; margin-top: 1px;">梭哈.AI <span class="mono" style="font-size: 10px; font-weight: 400; color: #4A453D;">@SUOHA_AI</span></div>
+                    </div>
+                </a>
+
+                <button type="button" id="btn-nav-reset" class="btn-nav-reset">
+                    重置 ↺
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container-main">
+
+        <section id="screen-home" class="editorial-surface fade-in">
+            <div class="quote-anchor-box">
+                <div style="display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.5rem; flex-wrap: wrap;">
+                    <span class="mono" style="font-size: 11px; font-weight: 700; color: #1F3A5F;">DAN KOE (@thedankoe) 原著核心框架</span>
+                    <a id="link-original-post" href="https://x.com/thedankoe/status/2125643815122002300" target="_blank" rel="noopener" style="font-size: 11px; color: #7E766A; text-decoration: underline;">查看长文原帖 ↗</a>
+                </div>
+                <blockquote style="margin: 0; font-size: 0.98rem; color: #141311; line-height: 1.7; border-left: 3px solid #1F3A5F; padding-left: 0.85rem;">
+                    “如果你每天能花 8 小时去实现别人的梦想，你就能每天花 1 小时实现自己的。每天清晨头脑最清醒、干扰最少的时候，把 1 小时专注在最能推你走向理想生活的那 1 件事上，一年就是 365 小时——你在 365 小时里能做成的事，远超你的想象。”
+                    <div style="font-size: 0.84rem; color: #7E766A; font-style: italic; margin-top: 0.4rem;">
+                        “If you can spend 8 hours building someone else’s dream, you can spend 1 hour building your own. But how you use that 1 hour determines everything... 1 hour of deep work is better than 0 hours, and you can drastically change your life in 365 hours.”
+                    </div>
+                </blockquote>
+            </div>
+
+            <div style="text-align: center; margin-bottom: 2rem;">
+                <div class="mono" style="display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; color: #1F3A5F; background: #F3EAD6; padding: 4px 12px; border-radius: 9999px; margin-bottom: 0.75rem;">
+                    THE 1-HOUR DEEP WORK ROUTINE · 每天清晨 1 小时深度工作自测
+                </div>
+                <h1 class="serif hero-h1" style="font-size: 2.15rem; font-weight: 800; color: #141311; margin: 0 0 0.85rem 0; line-height: 1.25;">
+                    你每天都在用忙碌换安全感，<br>还是在为自己攒下 365 小时高杠杆产出？
+                </h1>
+                <p style="font-size: 1.05rem; color: #4A453D; max-width: 42rem; margin: 0 auto; line-height: 1.65;">
+                    100% 还原 Dan Koe 万字长文《The deep work routine that changed my life (1 hour every morning)》。通过严格对应原文 4 大章节的 <strong>12 道实战自测题</strong>，查清你是否困在雇员反杠杆思维里，并直接定下你明天早上第 1 小时的具体行动协议（做产品还是写内容）。
+                </p>
+            </div>
+
+            <div class="grid-2" style="margin-bottom: 2rem;">
+                <div class="pillar-card">
+                    <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem;">
+                        <span style="font-size: 1.25rem;">⏳</span>
+                        <span class="mono" style="font-weight: 700; color: #1F3A5F; font-size: 0.95rem;">PART I · 忙碌幻觉 vs 创造力</span>
+                    </div>
+                    <p style="margin: 0; font-size: 0.88rem; color: #4A453D; line-height: 1.55;">
+                        人类历史上最忙的人地位最低。别把干满 12 小时或整天对着 AI 发消息当勋章，留出思考、策略和创造的空间。
+                    </p>
+                </div>
+
+                <div class="pillar-card">
+                    <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem;">
+                        <span style="font-size: 1.25rem;">🔨</span>
+                        <span class="mono" style="font-weight: 700; color: #1F3A5F; font-size: 0.95rem;">PART II · 雇员故障 vs 手艺人回归</span>
+                    </div>
+                    <p style="margin: 0; font-size: 0.88rem; color: #4A453D; line-height: 1.55;">
+                        朝九晚五拿死工资只是 100-200 年的临时故障。工具廉价之后，回到“电子农舍”靠细节打磨与代表作立身。
+                    </p>
+                </div>
+
+                <div class="pillar-card">
+                    <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem;">
+                        <span style="font-size: 1.25rem;">🎯</span>
+                        <span class="mono" style="font-weight: 700; color: #1F3A5F; font-size: 0.95rem;">PART III · 分心陷阱 vs 毕生志业</span>
+                    </div>
+                    <p style="margin: 0; font-size: 0.88rem; color: #4A453D; line-height: 1.55;">
+                        “人人都能造一切”是当下最大的分心陷阱。摆脱低技能天花板，死磕属于你的 1 件事，再与地球村互相付费。
+                    </p>
+                </div>
+
+                <div class="pillar-card">
+                    <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem;">
+                        <span style="font-size: 1.25rem;">⚡</span>
+                        <span class="mono" style="font-weight: 700; color: #1F3A5F; font-size: 0.95rem;">PART IV · 反杠杆思维 vs 晨间 1 小时</span>
+                    </div>
+                    <p style="margin: 0; font-size: 0.88rem; color: #4A453D; line-height: 1.55;">
+                        拆掉“等派活”和“按小时卖命”两大病根，落地「1 小时 / 1 项目 / 1 愿景 / 1 年 = 365 小时」睡后杠杆。
+                    </p>
+                </div>
+            </div>
+
+            <div style="text-align: center; padding-top: 0.5rem;">
+                <button type="button" id="btn-start-quiz" class="btn-dark">
+                    <span>开始 12 题清晨 1 小时深度工作自测</span>
+                    <span style="font-size: 1.2rem;">→</span>
+                </button>
+                <div style="margin-top: 1rem; display: flex; align-items: center; justify-content: center; gap: 1.5rem; flex-wrap: wrap; font-size: 12px; color: #7E766A;">
+                    <span>✓ 100% 对应 Dan Koe 原文四大章节</span>
+                    <span>✓ 纯本地运算 · 零隐私上传</span>
+                    <span>✓ 自动生成 1080P 专属协议海报</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="screen-quiz" class="editorial-surface hidden">
+            <div style="margin-bottom: 1.5rem;">
+                <div style="display: flex; align-items: center; justify-content: space-between; font-size: 12px; margin-bottom: 0.5rem; flex-wrap: wrap; gap: 6px;">
+                    <span id="quiz-pillar-badge" class="mono" style="font-weight: 700; color: #1F3A5F; background: #F3EAD6; padding: 2px 8px; border-radius: 4px;">
+                        PART I · 忙碌幻觉 vs 创造力
+                    </span>
+                    <span id="quiz-progress-text" class="mono" style="color: #7E766A; font-weight: 600;">
+                        QUESTION 01 / 12
+                    </span>
+                </div>
+                <div style="width: 100%; height: 6px; background: #EFE7D2; border-radius: 9999px; overflow: hidden;">
+                    <div id="quiz-progress-bar" style="width: 8.33%; height: 100%; background: #1F3A5F; transition: width 0.3s ease;"></div>
+                </div>
+            </div>
+
+            <div id="quiz-card" style="margin-bottom: 1.75rem;">
+                <div id="question-guidance" style="font-size: 12px; color: #1F3A5F; font-style: italic; margin-bottom: 0.5rem; border-left: 2px solid #1F3A5F; padding-left: 0.5rem; line-height: 1.55;">
+                    Dan Koe 原文：...
+                </div>
+                <h2 id="question-title" class="serif" style="font-size: 1.42rem; font-weight: 800; color: #141311; margin: 0 0 1.25rem 0; line-height: 1.4;">
+                    题目加载中...
+                </h2>
+                <div id="options-container"></div>
+            </div>
+
+            <div style="display: flex; align-items: center; justify-content: space-between; padding-top: 0.75rem; border-top: 1px solid #DFD5BE; flex-wrap: wrap; gap: 0.5rem;">
+                <button type="button" id="btn-prev-q" class="btn-light" style="padding: 0.65rem 1.4rem; font-size: 0.9rem;">
+                    ← 上一题
+                </button>
+                <div style="font-size: 12px; color: #7E766A;">
+                    点击选项自动跳转下一题（支持快捷键 A-D）
+                </div>
+            </div>
+        </section>
+
+        <section id="screen-result" class="editorial-surface hidden">
+            <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; padding-bottom: 1.25rem; border-bottom: 1.5px solid #DFD5BE; margin-bottom: 1.5rem;">
+                <div>
+                    <span id="result-maturity-badge" class="mono" style="font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 9999px; background: #F3EAD6; color: #1F3A5F; border: 1px solid #D8C9A8;">
+                        状态：高杠杆运行期
+                    </span>
+                    <span id="result-arch-tag" class="mono" style="font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 9999px; background: #FAF7F0; color: #141311; border: 1px solid #DFD5BE; margin-left: 6px;">
+                        象限 IV · 晨间 1 小时践行者
+                    </span>
+                    <h2 id="result-arch-title" class="serif" style="font-size: 1.9rem; font-weight: 800; color: #141311; margin: 0.6rem 0 0 0; line-height: 1.25;">
+                        晨间 1 小时践行者 · 高杠杆创造者
+                    </h2>
+                </div>
+
+                <div style="text-align: right; background: #F3EAD6; border: 2px solid #141311; padding: 0.75rem 1.5rem; border-radius: 18px;">
+                    <div class="mono" style="font-size: 11px; color: #7E766A; font-weight: 700;">深度工作与杠杆指数</div>
+                    <div style="display: flex; align-items: baseline; justify-content: flex-end; gap: 2px;">
+                        <span id="result-overall-score" class="serif" style="font-size: 2.75rem; font-weight: 900; color: #1F3A5F; line-height: 1;">88</span>
+                        <span style="font-size: 1.1rem; color: #4A453D; font-weight: 700;">/ 100</span>
+                    </div>
+                </div>
+            </div>
+
+            <div style="padding: 1.25rem 1.5rem; border-radius: 18px; background: #FAF7F0; border: 1.5px solid #DFD5BE; margin-bottom: 1.5rem;">
+                <div style="font-size: 12px; font-weight: 700; color: #1F3A5F; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 6px;">
+                    <span>📊</span>
+                    <span>当前工作方式诊断与核心卡点</span>
+                </div>
+                <p id="result-arch-desc" style="font-size: 0.96rem; color: #141311; line-height: 1.65; margin: 0 0 0.85rem 0;">
+                    诊断描述...
+                </p>
+                <div style="padding: 0.85rem 1.1rem; border-radius: 12px; background: #FFFFFF; border: 1px dashed #D8C9A8;">
+                    <div style="font-size: 12px; font-weight: 700; color: #C84B28; margin-bottom: 0.25rem;">
+                        ⚠️ 你现在最容易掉进去的坑：
+                    </div>
+                    <div id="result-bottleneck-text" style="font-size: 0.9rem; color: #4A453D; line-height: 1.55;">
+                        瓶颈分析...
+                    </div>
+                </div>
+            </div>
+
+            <div style="padding: 1.15rem 1.4rem; border-radius: 16px; background: #EEF3F8; border: 1.5px solid #1F3A5F; margin-bottom: 1.75rem;">
+                <div class="mono" style="font-size: 11px; font-weight: 800; color: #1F3A5F; margin-bottom: 0.35rem; letter-spacing: 0.04em;">
+                    ☀️ 明天早上第 1 小时具体干什么（Dan Koe 原文二选一指令）
+                </div>
+                <div id="result-morning-directive" style="font-size: 0.96rem; font-weight: 700; color: #141311; line-height: 1.6;">
+                    指令加载中...
+                </div>
+            </div>
+
+            <div style="margin-bottom: 2rem;">
+                <h3 class="serif" style="font-size: 1.2rem; font-weight: 700; color: #141311; margin: 0 0 1rem 0;">
+                    原文 4 大章节维度得分分解 (各 3 题 · 满分 100)
+                </h3>
+                <div class="grid-2" id="dimension-bars-container"></div>
+            </div>
+
+            <div style="padding: 1.35rem 1.5rem; border-radius: 18px; background: #FAF7F0; border: 2px solid #141311; margin-bottom: 2rem;">
+                <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                    <div class="serif" style="font-size: 1.25rem; font-weight: 800; color: #141311; display: flex; align-items: center; gap: 8px;">
+                        <span>🚀</span>
+                        <span>DAN KOE「1-1-1-1 协议」365 小时落地路线图</span>
+                    </div>
+                    <span class="mono" style="font-size: 11px; color: #1F3A5F; font-weight: 700; background: #F3EAD6; padding: 2px 8px; border-radius: 4px;">
+                        1 HOUR · 1 PROJECT · 1 VISION · 1 YEAR
+                    </span>
+                </div>
+                <div id="roadmap-container" style="display: flex; flex-direction: column; gap: 0.85rem;"></div>
+            </div>
+
+            <div style="text-align: center; padding-top: 1rem; border-top: 1px solid #DFD5BE; display: flex; align-items: center; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+                <button type="button" id="btn-gen-poster" class="btn-dark">
+                    <span>生成 1080P 专属晨间协议海报 🖼️</span>
+                </button>
+                <button type="button" id="btn-copy-result" class="btn-light">
+                    <span>复制诊断结果 📋</span>
+                </button>
+                <button type="button" id="btn-result-reset" class="btn-light">
+                    <span>重新自测 ↺</span>
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="poster-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="poster-modal-title">
+        <div class="modal-card">
+            <div style="padding: 1rem 1.25rem; border-bottom: 1.5px solid #DFD5BE; display: flex; align-items: center; justify-content: space-between; background: #F3EAD6;">
+                <div style="display: flex; align-items: center; gap: 8px;">
+                    <span style="font-size: 1.1rem;">🖼️</span>
+                    <span id="poster-modal-title" class="serif" style="font-weight: 700; font-size: 1.05rem; color: #141311;">1080P 晨间 1 小时深度工作协议海报</span>
+                </div>
+                <button type="button" id="btn-close-modal-x" aria-label="关闭弹窗" style="background: none; border: none; font-size: 1.3rem; line-height: 1; cursor: pointer; color: #7E766A;">✕</button>
+            </div>
+
+            <div style="padding: 1rem; overflow-y: auto; text-align: center; background: #FAF7F0;">
+                <img id="poster-preview-img" src="" alt="1080P 晨间 1 小时深度工作协议海报预览" style="max-width: 100%; height: auto; margin: 0 auto; border-radius: 12px; box-shadow: 0 8px 20px rgba(0,0,0,0.15); border: 1.5px solid #141311;">
+            </div>
+
+            <div style="padding: 1rem 1.25rem; border-top: 1.5px solid #DFD5BE; background: #F3EAD6; display: flex; align-items: center; justify-content: flex-end; gap: 0.75rem;">
+                <button type="button" id="btn-close-modal-cancel" class="btn-light" style="padding: 0.6rem 1.2rem; font-size: 0.9rem;">
+                    关闭
+                </button>
+                <button type="button" id="btn-download-poster" class="btn-dark" style="padding: 0.6rem 1.4rem; font-size: 0.9rem;">
+                    下载高清海报 💾
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast-banner" class="toast-notification" role="status" aria-live="polite"></div>
+
+    <footer class="site-footer">
+        <div style="max-width: 54rem; margin: 0 auto; display: flex; flex-direction: column; gap: 0.6rem; align-items: center;">
+            <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: center;">
+                <span class="mono" style="font-weight: 700; color: #141311;">KOE LABS · MODEL 05</span>
+                <span>•</span>
+                <span>原著理论：Dan Koe (<a href="https://x.com/thedankoe" target="_blank" rel="noopener" style="color: #141311; text-decoration: underline;">@thedankoe</a>)</span>
+                <span>•</span>
+                <span>制作出品：梭哈.AI (<a href="https://x.com/SUOHA_AI" target="_blank" rel="noopener" style="color: #1F3A5F; font-weight: 700; text-decoration: underline;">@SUOHA_AI</a>)</span>
+            </div>
+            <div>
+                代码完全开源于 GitHub · 欢迎 Star 与 Fork · 仅供个人专注力与工作方式自查，非投资建议 (DYOR)
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        var AVATAR_DANKOE = "data:image/jpeg;base64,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";
+        var AVATAR_SUOHA = "data:image/jpeg;base64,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";
+
+        var questions = [
+            {
+                pillar: "BUSYNESS",
+                pillarName: "PART I · 忙碌幻觉 vs 创造力",
+                guidance: "Dan Koe 原文：在人类绝大多数历史里，最忙的人地位最低。亚里士多德说没有闲暇就无法成为智者，塞涅卡说最忙的人往往成就最少。未来，整天守着电脑跟 AI 来回发消息同样会被视为低阶状态。",
+                title: "01. 你怎么看待“我很忙”？每天干满 8-12 小时，给你带来的是成就感还是警觉？",
+                options: [
+                    { score: 100, label: "A", text: "非常警惕“假忙碌”：我刻意留出不碰杂事的思考和创造时间，看重单位时间的产出，绝不把干满 12 小时或天天泡在电脑前当成勋章。" },
+                    { score: 70, label: "B", text: "道理明白，知道光忙没用，但真闲下来留白思考时还是会有点心虚，容易忍不住去回消息、找点杂活干。" },
+                    { score: 40, label: "C", text: "习惯用“我很忙”来证明自己有价值，日程表排得密不透风，一天下来累得半死，回头看却全是在推进别人的事。" },
+                    { score: 10, label: "D", text: "每天从早到晚被工作、消息和各种临时任务推着走，几乎没有属于自己的清醒思考时间，也不知道还能怎么改。" }
+                ]
+            },
+            {
+                pillar: "BUSYNESS",
+                pillarName: "PART I · 忙碌幻觉 vs 创造力",
+                guidance: "Dan Koe 原文：我说每天只工作 2-4 小时某种程度上是撒谎——如果算上散步、阅读、学习、思考和睡眠，我其实在“工作”24 小时，因为这一切都在为我每天 1 小时的核心产出供能。",
+                title: "02. 你觉得什么才算“工作”？你的收入和成果是靠坐班时长堆出来的，还是靠头脑的创造力？",
+                options: [
+                    { score: 100, label: "A", text: "我的日常阅读、散步、观察和复盘都在持续为我的核心输出供能；我知道 1 小时高质量创造的价值，可以远超 10 小时机械劳动。" },
+                    { score: 70, label: "B", text: "已经开始靠脑力和专业判断赚钱，但平时还是容易陷入低价值执行，留给深度阅读和慢思考的时间偏少。" },
+                    { score: 40, label: "C", text: "潜意识里依然认为“坐在工位上敲键盘才算干活”，离开电脑就彻底断电，不觉得散步和思考与赚钱有任何关系。" },
+                    { score: 10, label: "D", text: "目前的收入完全和工时、体力死绑在一起，只要停下不干活、不打卡，收入和积累就立刻归零。" }
+                ]
+            },
+            {
+                pillar: "BUSYNESS",
+                pillarName: "PART I · 忙碌幻觉 vs 创造力",
+                guidance: "Dan Koe 原文：你上一次在动工之前问自己——“如果今天只能做一件事，哪一件事能把我推向目标最远？”是什么时候？大概率从来没有过。",
+                title: "03. 每天早上坐下来开始干活前，你的第一个动作通常是什么？",
+                options: [
+                    { score: 100, label: "A", text: "先明确今天推进个人目标最大的那 1 件事，屏蔽消息和干扰，在头脑最清醒的早晨第一时间把它干完。" },
+                    { score: 70, label: "B", text: "心里大概有最重要的事，但经常忍不住先扫一眼微信、邮件或信息流，等反应过来已经过去半小时。" },
+                    { score: 40, label: "C", text: "按待办清单里最顺手、最简单的小事做起，或者谁催得紧就先处理谁的，真正重要的事永远往后拖。" },
+                    { score: 10, label: "D", text: "从来没在开工前问过“今天哪 1 件事最重要”，每天一睁眼就被通知、热搜和别人派下来的活牵着走。" }
+                ]
+            },
+            {
+                pillar: "CRAFTSMAN",
+                pillarName: "PART II · 雇员故障 vs 手艺人回归",
+                guidance: "Dan Koe 原文：智人存在了 30 万年，朝九晚五拿死工资只有 100-200 年。学校按工厂流水线把人驯化成听指令的雇员；历史上常态是拥有自己的作品，打工只是一次临时故障。",
+                title: "04. 你把“一份稳定的工作和职位头衔”当成什么？",
+                options: [
+                    { score: 100, label: "A", text: "清醒地把它当作现阶段的现金流跳板（或早已独立），绝不把个人价值绑在公司头衔上，正在持续建立归自己所有的作品和资产。" },
+                    { score: 70, label: "B", text: "已经意识到打工只是工业时代的产物、随时可能不稳定，心里想出来做点自己的事，但还没有真正把个人作品落下来。" },
+                    { score: 40, label: "C", text: "虽然经常抱怨上班无聊消耗生命，但一想到离开工资单就极度焦虑，本质上还是把安全和身份认同寄托在雇主身上。" },
+                    { score: 10, label: "D", text: "觉得老老实实听老板安排、拿死工资升职加薪就是唯一正常的人生路径，从未想过要“拥有自己的作品”。" }
+                ]
+            },
+            {
+                pillar: "CRAFTSMAN",
+                pillarName: "PART II · 雇员故障 vs 手艺人回归",
+                guidance: "Dan Koe 原文：我们正在重回手艺人时代。手艺人的价值取决于“如何使用工具”。今天电脑、网络和 AI 人人都能买到，真正拉开差距的，是对细节的痴迷、愿景和倾注心血的作品（Masterpiece）。",
+                title: "05. 当 AI 和电脑让“人人都能做出点东西”时，你对待自己手头作品的态度是什么？",
+                options: [
+                    { score: 100, label: "A", text: "像手艺人一样死磕打磨：工具只是杠杆，我愿意在结构、视角和细节上反复推敲，把每一份公开发布的作品当成自己的代表作。" },
+                    { score: 70, label: "B", text: "对质量有一定要求，但时间一紧或遇到一点麻烦就容易妥协，经常在“做到 70 分差不多得了”的时候草草交差。" },
+                    { score: 40, label: "C", text: "更习惯用 AI 或模板快速批量凑合，只追求数量和省事，自己回头看都觉得平庸、缺乏打磨的痕迹。" },
+                    { score: 10, label: "D", text: "觉得反正 AI 什么都能做、自己拼不过大厂和工具，干脆放弃打磨任何手艺，一直停留在观望状态。" }
+                ]
+            },
+            {
+                pillar: "CRAFTSMAN",
+                pillarName: "PART II · 雇员故障 vs 手艺人回归",
+                guidance: "Dan Koe 原文：Alvin Toffler 在《第三次浪潮》里预言工作会回到家里（电子农舍），我们重新成为既生产又消费的“产消者（Prosumer）”——在数字地球村里，靠自己的特长与人互相交换价值。",
+                title: "06. 在今天的互联网“地球村”里，你目前的角色更接近哪一种？",
+                options: [
+                    { score: 100, label: "A", text: "标准的产消者（Prosumer）：我不仅消费别人提供的好工具和内容，也在持续产出自己独特的作品/服务，并已经有真实陌生人愿意为此关注或付费。" },
+                    { score: 70, label: "B", text: "开始尝试发一些自己的思考或小作品，偶尔有陌生人点赞互动，但还没稳定跑通持续输出和价值交换。" },
+                    { score: 40, label: "C", text: "95% 的时间都在刷别人的内容、买别人的课、围观别人赚钱，自己几乎从不公开输出任何属于自己的东西。" },
+                    { score: 10, label: "D", text: "纯被动消费者：每天刷短视频和信息流消磨时间，在互联网上没有任何代表自己的作品、观点或阵地。" }
+                ]
+            },
+            {
+                pillar: "LIFES_WORK",
+                pillarName: "PART III · 分心陷阱 vs 毕生志业",
+                guidance: "Dan Koe 原文：“人人都能造一切”是我们这个时代最大的分心陷阱。为了省下 10-20 美元的订阅费自己去造轮子，而不是专注于每小时能赚 1000 美元的高杠杆动作，极其愚蠢。未来是每个人做好自己的 1 件事，然后互相付费。",
+                title: "07. 面对满天飞的新 AI 工具和“自己也能随便做个软件/副业”的诱惑，你的真实状态是？",
+                options: [
+                    { score: 100, label: "A", text: "极其克制且聚焦：愿意直接花钱买优秀手艺人做的工具和服务，把全部注意力死磕在自己的那 1 件主线事业上，不被新玩具带偏。" },
+                    { score: 70, label: "B", text: "有自己的主线方向，但每隔一两周还是会手痒去折腾一下新出的 AI 工具或新副业点子，事后发现浪费了不少时间。" },
+                    { score: 40, label: "C", text: "典型“什么都想做”的分心者：电脑里存了一堆做了一半的项目、工具和想法，热衷于研究怎么自己造小轮子，但没有一件真正做透。" },
+                    { score: 10, label: "D", text: "每天刷着“软件已死、信息已死、一切都完了”的焦虑言论，越看越觉得干什么都没意义，干脆原地不动。" }
+                ]
+            },
+            {
+                pillar: "LIFES_WORK",
+                pillarName: "PART III · 分心陷阱 vs 毕生志业",
+                guidance: "Dan Koe 原文：传统工作的技能天花板很低——当你学够了能应付日常的本事，工作就变得重复乏味，既无聊又没有向上生长的自由，人很容易因此陷入放纵和退化型娱乐。",
+                title: "08. 你现在每天投入最多时间做的事，还有没有让你持续生长的空间？",
+                options: [
+                    { score: 100, label: "A", text: "正在深耕一条几乎没有上限的路：兴趣很深、每天都在遇到新挑战并长出新本事，工作本身就能带来心流和满足感。" },
+                    { score: 70, label: "B", text: "主业已经有点摸到天花板、开始重复消耗，但我已经在业余时间开拓了一条真正感兴趣、上限极高的新方向。" },
+                    { score: 40, label: "C", text: "早就学会了手头那套套路，现在基本是在机械重复混日子（coast），下班后因为空虚无聊，只能靠刷手机、打游戏或暴饮暴食麻醉自己。" },
+                    { score: 10, label: "D", text: "对现在做的事毫无兴趣可言，纯粹为了糊口硬撑，既看不到成长空间，也完全没想过换一条能让自己全情投入的路。" }
+                ]
+            },
+            {
+                pillar: "LIFES_WORK",
+                pillarName: "PART III · 分心陷阱 vs 毕生志业",
+                guidance: "Dan Koe 原文：人们总纠结于必须先给自己的“毕生志业”起一个精确的名字。其实它不是一份有固定说明书的岗位，而是一条在未知中边学、边想、边做的路。",
+                title: "09. 面对“我到底适合做什么 / 我的毕生志业是什么”，你目前的推进方式是？",
+                options: [
+                    { score: 100, label: "A", text: "不再空想标签，而是沿着自己最痴迷的兴趣边学、边输出、边根据真实反馈修正方向，在行动里越走越清晰。" },
+                    { score: 70, label: "B", text: "有 2-3 个很感兴趣的方向，也做过一点小尝试，但心里还是时不时犹豫“这到底是不是我终极想干的事”，节奏时断时续。" },
+                    { score: 40, label: "C", text: "一直卡在“必须先找到 100% 完美的定位和方向再开始”的思考瘫痪里，想了大半年，笔记本记满，实际作品一件没发。" },
+                    { score: 10, label: "D", text: "从未认真盘点过自己真正热爱什么、能给别人解决什么问题，对未来方向完全是一片空白。" }
+                ]
+            },
+            {
+                pillar: "LEVERAGE",
+                pillarName: "PART IV · 反杠杆思维 vs 晨间 1 小时",
+                guidance: "Dan Koe 原文：雇员思维的第一个反杠杆病根，是“大多数人需要别人告诉自己该干嘛”。他们很难接受，世界上真正厉害的事，本来就是在没有说明书的情况下靠试错（trial and error）摸出来的。",
+                title: "10. 当一件事没有老板派活、没有标准教程、没人保证一定会成功时，你的第一反应是？",
+                options: [
+                    { score: 100, label: "A", text: "完全接受不确定性：直接拆出最小一步先干起来，把失败和冷场当成收集数据的试错过程，根据市场反馈快速迭代。" },
+                    { score: 70, label: "B", text: "愿意自己琢磨，但往往要先花太多时间找攻略、看教程、等一个更稳妥的方案，动手试错的速度还是偏慢。" },
+                    { score: 40, label: "C", text: "一没有明确指令和标准答案就浑身焦虑，总希望有人手把手教每一步该点哪里，否则就迟迟不敢迈出第一步。" },
+                    { score: 10, label: "D", text: "习惯了完全听安排干活，如果没人布置任务或给现成模板，我基本会彻底停滞，转头去刷手机逃避。" }
+                ]
+            },
+            {
+                pillar: "LEVERAGE",
+                pillarName: "PART IV · 反杠杆思维 vs 晨间 1 小时",
+                guidance: "Dan Koe 原文：雇员思维的第二个病根，是无法把时间和钱拆开。其实就像约会：只有两件事决定结果——打磨你的产品（让你自己有价值）和持续发内容获客（出现在人群面前）。而且不能发 2 周没流量就放弃。",
+                title: "11. 用 Dan Koe 的“约会法则”来检视你自己（产品价值 × 持续曝光），你现在处于哪种状态？",
+                options: [
+                    { score: 100, label: "A", text: "两条腿都在跑且已经理解睡后杠杆：手里有持续打磨的产品/服务，同时坚持长期公开发内容引流，并在根据转化数据持续优化，绝不发两周就弃坑。" },
+                    { score: 70, label: "B", text: "只占了一头：要么闷头打磨了不错的能力/产品但几乎不发内容没人知道，要么发了不少内容但还没有一个能承接变现的产品/服务。" },
+                    { score: 40, label: "C", text: "发过几次内容或做过一点尝试，但坚持不到 2-3 周看没啥流量和成交，就觉得“不适合我”直接放弃了。" },
+                    { score: 10, label: "D", text: "既没有拿得出手的产品或服务，也从不在公域持续发内容，脑子里还完全停留在“干满 40 小时领死工资”的线性思维里。" }
+                ]
+            },
+            {
+                pillar: "LEVERAGE",
+                pillarName: "PART IV · 反杠杆思维 vs 晨间 1 小时",
+                guidance: "Dan Koe 原文：每天划出 1 小时，只做 1 个有意义的项目，瞄准 1 个未来愿景，一天接一天坚持 1 年就是 365 小时。没产品就用这 1 小时做产品；有产品就用这 1 小时写内容。",
+                title: "12. 诚实看过去 30 天：你有没有把每天清晨最清醒的第 1 小时，固定留给自己的 1 个项目？",
+                options: [
+                    { score: 100, label: "A", text: "已经跑起来了：每天早上雷打不动先留出 1-3 小时，专心推进自己最核心的 1 个项目（做产品或写内容），不干完绝不碰杂事。" },
+                    { score: 70, label: "B", text: "试过几次早起干自己的事，状态好的时候能坚持几天，但一遇到加班、熬夜或突发琐事就断档，还没形成每天固定的节奏。" },
+                    { score: 40, label: "C", text: "只有周末或某天突然焦虑时才会猛干几个小时，平时工作日把清醒时间全给了上班和刷手机，留给自己的时间几乎为 0。" },
+                    { score: 10, label: "D", text: "过去 30 天里，每天清晨给自己的项目投入 0 小时——一直想着“等以后有整块时间再说”，结果一年又过去了。" }
+                ]
+            }
+        ];
+
+        var archetypes = {
+            DEEP_WORK_BUILDER: {
+                id: "DEEP_WORK_BUILDER",
+                tag: "象限 IV · 晨间 1 小时践行者",
+                title: "晨间 1 小时践行者 · 高杠杆创造者",
+                badge: "高杠杆运行期",
+                desc: "你已经跳出了工业时代的雇员驯化，明白最忙的人往往成就最少。你不再把 8-12 小时的盲目忙碌当成安全感，而是把每天头脑最清醒的 1-3 小时固定留给自己的毕生志业——同时打磨产品价值与公开内容分发，让代码和媒体在你睡觉时继续为你工作。",
+                bottleneck: "下一阶段最大的敌人不是懒惰，而是“什么都想做”的新诱惑。保持手艺人的克制，继续只优化两件事：打磨你的产品/服务 + 迭代高自然流量内容，把每天 1 小时稳步扩到 2-3 小时。",
+                roadmap: [
+                    { phase: "DAY 1-30", goal: "锁死晨间 1-3 小时，砍掉多余副线", act: "把每天早上最清醒的 1-3 小时完全隔绝消息和杂活，只推进 1 个核心项目；花钱买现成好工具，绝不为了省小钱自己造轮子分散火力。" },
+                    { phase: "DAY 31-90", goal: "同步迭代「产品 × 流量」转化率", act: "像 Dan Koe 说的那样，围绕核心作品持续调整内容、落地页和产品细节，把单次输出转化为长期可复用的无许可杠杆。" },
+                    { phase: "DAY 91-365", goal: "365+ 小时复利与代表作沉淀", act: "让阅读、散步与思考继续滋养每天的高密度创作，持续积累属于自己的代表作（Masterpiece），把个人时间彻底从按小时计费里解放出来。" }
+                ]
+            },
+            UNLEVERAGED_CRAFTSMAN: {
+                id: "UNLEVERAGED_CRAFTSMAN",
+                tag: "象限 III · 缺一边杠杆的手艺人",
+                title: "缺一边杠杆的手艺人 · 约会拼图缺一半",
+                badge: "单腿发力期",
+                desc: "你已经摆脱了纯粹听指令打工的心态，也有自己的思考深度、手艺或输出习惯。但用 Dan Koe 的“约会比喻”来看，你现在缺了另一半拼图：要么手里有不错的能力和产品但从不公开发内容让别人看见，要么写了不少内容但一直没做出能睡后成交的产品。",
+                bottleneck: "只有价值没有曝光，或者只有曝光没有承接，都无法形成睡后杠杆。别再反复打磨你本来就擅长的那一半，明天早上的第 1 小时必须拿来补齐短板那一半。",
+                roadmap: [
+                    { phase: "DAY 1-30", goal: "明天早上第 1 小时直接补齐缺口", act: "严格执行原文二选一指令：如果你还没产品，这 30 天每天早上 1 小时专心做出第 1 个最小产品/服务；如果你已有产品，每天早上 1 小时公开发内容让人看见。" },
+                    { phase: "DAY 31-90", goal: "撑过“2 周劝退期”，持续根据反馈修正", act: "Dan Koe 提醒，做好一件事绝不可能只靠 2 周。坚持连续 60-90 天公开迭代，不因前两周冷场就缩回舒适区，用真实用户反馈打磨产品和表达。" },
+                    { phase: "DAY 91-365", goal: "跑通“睡后成交”的完整杠杆闭环", act: "让每天 1 小时写出的内容成为稳定流量入口，让你的产品承接转化，把 365 小时的深度工作变成真正摆脱工时束缚的个人事业。" }
+                ]
+            },
+            DISTRACTED_BUILDER: {
+                id: "DISTRACTED_BUILDER",
+                tag: "象限 II · “什么都想做”的分心者",
+                title: "“什么都想做”的分心者 · 火力过度分散",
+                badge: "方向摇摆期",
+                desc: "你早就看清了打工的天花板，也很积极地关注 AI、副业和各种新机会。但你掉进了 Dan Koe 点名的时代最大陷阱——“人人都能造一切（Anyone can build anything）”。新工具、新点子不断拉扯你的注意力，或者发两周内容没起色就换方向，导致 365 小时被切碎在十几个半成品上。",
+                bottleneck: "未来不是每个人自己造一切，而是每个人死磕自己的 1 件事再互相交易。你缺的不是点子和工具，而是把多余项目全砍掉、连续一年只打一口井的定力。",
+                roadmap: [
+                    { phase: "DAY 1-30", goal: "做减法：只留 1 个项目 + 1 个愿景", act: "把电脑里其他半成品全部封存，只选 1 个你最感兴趣且能给别人提供价值的项目；停止为了省 10-20 美元订阅费自己造轮子，把每天清晨第 1 小时全押在这 1 件事上。" },
+                    { phase: "DAY 31-90", goal: "戒掉“2 周弃坑”，走通最小试错闭环", act: "不再等“想清楚终极毕生志业叫什么”，带着不完美的第 1 版直接公开发布，连续 90 天只在这个方向上根据反馈微调，禁止中途换赛道。" },
+                    { phase: "DAY 91-365", goal: "用 365 小时打磨出一件拿得出手的代表作", act: "把每天的 1 小时逐步扩充到 2 小时，从“什么都懂一点的折腾者”变成在地球村里能靠 1 项过硬作品稳定换钱的手艺人。" }
+                ]
+            },
+            BUSY_EMPLOYEE: {
+                id: "BUSY_EMPLOYEE",
+                tag: "象限 I · 被忙碌困住的雇员",
+                title: "被忙碌困住的雇员 · 反杠杆思维受困",
+                badge: "急需松绑期",
+                desc: "你目前仍被工业时代的雇员剧本牢牢框住：每天花 8-12 小时推进别人的愿景，把“我很忙”当成安全感；潜意识里习惯等老板派活、按小时换死工资，一旦离开指令就容易焦虑停滞。留给自己的清醒思考与深度创造时间接近 0 小时。",
+                bottleneck: "同时踩中了雇员思维的两大反杠杆病根——“等着别人告诉自己该干嘛”以及“无法把时间和钱拆开”。不先从别人手里抢回每天早上的 1 小时，哪怕再努力加班，明年依然在原地打转。",
+                roadmap: [
+                    { phase: "DAY 1-30", goal: "从明天起抢回清晨第 1 小时（0 → 1）", act: "不用辞职，也不用先想宏大计划。明天早起 1 小时，不看工作消息、不刷手机，先问自己“今天哪 1 件事最能推我靠近想要的生活”，用这 1 小时开始你的第 1 个小项目。" },
+                    { phase: "DAY 31-90", goal: "练习在“没说明书”的情况下动手试错", act: "刻意戒掉“等教程、等别人布置任务”的习惯：在你的兴趣领域里，通过每天 1 小时阅读、思考并公开发布你的第一批作品或最小服务，完成从纯消费者到产消者的跨越。" },
+                    { phase: "DAY 91-365", goal: "攒满 365 小时，亲手验证非工时收入", act: "把这 1 小时变成雷打不动的日常，先做出一个能帮助他人的最小产品或服务，再持续用内容让人看见——只要赚到第一笔不靠坐班换来的钱，你的思维就会彻底松绑。" }
+                ]
+            }
+        };
+
+        var currentQuestionIndex = 0;
+        var userAnswers = new Array(questions.length).fill(null);
+        var latestReportData = null;
+        var generatedPosterDataURL = null;
+        var isTransitioning = false;
+        var toastTimer = null;
+
+        var preloadedDanImg = new Image();
+        preloadedDanImg.src = AVATAR_DANKOE;
+
+        var preloadedSuohaImg = new Image();
+        preloadedSuohaImg.src = AVATAR_SUOHA;
+
+        function showToast(message) {
+            var toast = document.getElementById('toast-banner');
+            if (!toast) return;
+            toast.innerText = message;
+            toast.classList.add('visible');
+            if (toastTimer) clearTimeout(toastTimer);
+            toastTimer = setTimeout(function() {
+                toast.classList.remove('visible');
+            }, 2800);
+        }
+
+        function showScreen(screenId) {
+            document.getElementById('screen-home').classList.add('hidden');
+            document.getElementById('screen-quiz').classList.add('hidden');
+            document.getElementById('screen-result').classList.add('hidden');
+            var target = document.getElementById(screenId);
+            if (target) {
+                target.classList.remove('hidden');
+                target.classList.remove('fade-in');
+                void target.offsetWidth;
+                target.classList.add('fade-in');
+            }
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function startAssessment() {
+            currentQuestionIndex = 0;
+            userAnswers = new Array(questions.length).fill(null);
+            isTransitioning = false;
+            showScreen('screen-quiz');
+            renderQuestion();
+        }
+
+        function resetToHome() {
+            currentQuestionIndex = 0;
+            userAnswers = new Array(questions.length).fill(null);
+            latestReportData = null;
+            generatedPosterDataURL = null;
+            isTransitioning = false;
+            closePosterModal();
+            showScreen('screen-home');
+        }
+
+        function renderQuestion() {
+            var q = questions[currentQuestionIndex];
+            var qNum = currentQuestionIndex + 1;
+            var totalQ = questions.length;
+
+            document.getElementById('quiz-pillar-badge').innerText = q.pillarName;
+            document.getElementById('quiz-progress-text').innerText = "QUESTION " + (qNum < 10 ? "0" + qNum : qNum) + " / " + totalQ;
+            document.getElementById('quiz-progress-bar').style.width = ((qNum / totalQ) * 100) + "%";
+
+            document.getElementById('question-guidance').innerText = q.guidance;
+            document.getElementById('question-title').innerText = q.title;
+
+            var optsContainer = document.getElementById('options-container');
+            optsContainer.innerHTML = '';
+
+            q.options.forEach(function(opt, idx) {
+                var isSelected = (userAnswers[currentQuestionIndex] === idx);
+                var btn = document.createElement('button');
+                btn.type = "button";
+                btn.id = "quiz-opt-" + opt.label.toLowerCase();
+                btn.className = "option-tile" + (isSelected ? " selected" : "");
+                btn.onclick = function() { selectOption(idx); };
+
+                var leftContent = document.createElement('div');
+                leftContent.style.display = "flex";
+                leftContent.style.alignItems = "flex-start";
+                leftContent.style.gap = "0.75rem";
+
+                var badge = document.createElement('span');
+                badge.className = "mono";
+                badge.style.display = "inline-flex";
+                badge.style.alignItems = "center";
+                badge.style.justifyContent = "center";
+                badge.style.width = "26px";
+                badge.style.height = "26px";
+                badge.style.borderRadius = "9999px";
+                badge.style.backgroundColor = isSelected ? "#1F3A5F" : "#F3EAD6";
+                badge.style.color = isSelected ? "#FAF7F0" : "#141311";
+                badge.style.fontWeight = "700";
+                badge.style.fontSize = "12px";
+                badge.style.flexShrink = "0";
+                badge.innerText = opt.label;
+
+                var textSpan = document.createElement('span');
+                textSpan.style.fontSize = "0.95rem";
+                textSpan.style.lineHeight = "1.55";
+                textSpan.style.color = "#141311";
+                textSpan.innerText = opt.text;
+
+                leftContent.appendChild(badge);
+                leftContent.appendChild(textSpan);
+
+                var rightIndicator = document.createElement('div');
+                rightIndicator.style.flexShrink = "0";
+                rightIndicator.style.fontSize = "1.1rem";
+                rightIndicator.style.color = isSelected ? "#1F3A5F" : "#C5B99F";
+                rightIndicator.innerText = isSelected ? "●" : "○";
+
+                btn.appendChild(leftContent);
+                btn.appendChild(rightIndicator);
+                optsContainer.appendChild(btn);
+            });
+
+            var btnPrev = document.getElementById('btn-prev-q');
+            if (btnPrev) {
+                btnPrev.style.visibility = (currentQuestionIndex === 0) ? 'hidden' : 'visible';
+            }
+        }
+
+        function selectOption(optionIndex) {
+            if (isTransitioning) return;
+            isTransitioning = true;
+            userAnswers[currentQuestionIndex] = optionIndex;
+            renderQuestion();
+
+            setTimeout(function() {
+                isTransitioning = false;
+                if (currentQuestionIndex < questions.length - 1) {
+                    currentQuestionIndex++;
+                    renderQuestion();
+                } else {
+                    calculateAndShowResults();
+                }
+            }, 180);
+        }
+
+        function prevQuestion() {
+            if (isTransitioning) return;
+            if (currentQuestionIndex > 0) {
+                currentQuestionIndex--;
+                renderQuestion();
+            }
+        }
+
+        function calculateAndShowResults() {
+            var busySum = 0, craftSum = 0, workSum = 0, levSum = 0;
+
+            for (var i = 0; i < questions.length; i++) {
+                var ansIdx = userAnswers[i] !== null ? userAnswers[i] : 0;
+                var sc = questions[i].options[ansIdx].score;
+                var pil = questions[i].pillar;
+
+                if (pil === "BUSYNESS") busySum += sc;
+                else if (pil === "CRAFTSMAN") craftSum += sc;
+                else if (pil === "LIFES_WORK") workSum += sc;
+                else if (pil === "LEVERAGE") levSum += sc;
+            }
+
+            var busyScore = Math.round(busySum / 3);
+            var craftScore = Math.round(craftSum / 3);
+            var workScore = Math.round(workSum / 3);
+            var levScore = Math.round(levSum / 3);
+            var overallScore = Math.round((busyScore + craftScore + workScore + levScore) / 4);
+
+            var archKey = "DEEP_WORK_BUILDER";
+            if (overallScore >= 75 && busyScore >= 60 && craftScore >= 60 && workScore >= 60 && levScore >= 60) {
+                archKey = "DEEP_WORK_BUILDER";
+            } else if (overallScore < 45 || (busyScore <= 45 && craftScore <= 45)) {
+                archKey = "BUSY_EMPLOYEE";
+            } else if (workScore <= 55 && workScore <= levScore) {
+                archKey = "DISTRACTED_BUILDER";
+            } else if (levScore <= 60) {
+                archKey = "UNLEVERAGED_CRAFTSMAN";
+            } else if (overallScore >= 65) {
+                archKey = "DEEP_WORK_BUILDER";
+            } else {
+                archKey = "DISTRACTED_BUILDER";
+            }
+
+            var q11Ans = userAnswers[10] !== null ? userAnswers[10] : 0;
+            var morningDirective = "";
+            if (q11Ans === 0) {
+                morningDirective = "你已经同时在跑产品与内容：把每天清晨的 1 小时稳步扩到 2-3 小时，每天动工前只问自己——今天哪 1 个改动最能拉升产品价值或自然流量？";
+            } else if (q11Ans === 1) {
+                morningDirective = "你已经占了“约会法则”的一头：明天早上第 1 小时专攻缺的那一半——如果已有产品/手艺但没人知道，就用这 1 小时写内容；如果已有内容但没承接，就用这 1 小时做出你的第 1 个产品。";
+            } else {
+                morningDirective = "Dan Koe 原文直接指令：如果你还没有产品，明天清晨头脑最清醒的第 1 小时，屏蔽所有消息和杂事，专心做出你的第 1 个最小产品或服务；做好之后，再用每天这 1 小时持续写内容。";
+            }
+
+            var arch = archetypes[archKey];
+
+            latestReportData = {
+                overallScore: overallScore,
+                busyScore: busyScore,
+                craftScore: craftScore,
+                workScore: workScore,
+                levScore: levScore,
+                morningDirective: morningDirective,
+                arch: arch,
+                dateStr: new Date().toLocaleDateString('zh-CN', { year: 'numeric', month: '2-digit', day: '2-digit' })
+            };
+
+            document.getElementById('result-maturity-badge').innerText = "状态：" + arch.badge;
+            document.getElementById('result-arch-tag').innerText = arch.tag;
+            document.getElementById('result-arch-title').innerText = arch.title;
+            document.getElementById('result-overall-score').innerText = overallScore;
+            document.getElementById('result-arch-desc').innerText = arch.desc;
+            document.getElementById('result-bottleneck-text').innerText = arch.bottleneck;
+            document.getElementById('result-morning-directive').innerText = morningDirective;
+
+            var dims = [
+                { name: "PART I · 忙碌幻觉 vs 创造力", score: busyScore, desc: busyScore >= 80 ? "警惕假忙碌，能把清醒时间留给高价值思考" : (busyScore >= 50 ? "懂道理但仍容易被消息和杂事打断" : "把忙碌当安全感，时间全耗在别人愿景上") },
+                { name: "PART II · 雇员故障 vs 手艺人回归", score: craftScore, desc: craftScore >= 80 ? "跳出死工资心态，靠细节打磨与代表作交换价值" : (craftScore >= 50 ? "想做自己的作品，但打磨深度和输出还不稳" : "仍困在打工和纯被动消费角色里") },
+                { name: "PART III · 分心陷阱 vs 毕生志业", score: workScore, desc: workScore >= 80 ? "聚焦 1 条无上限主线，不被新玩具和标签卡死" : (workScore >= 50 ? "方向大致有了，但还容易被新工具或犹豫拖慢" : "要么停在低天花板混日子，要么什么都想做") },
+                { name: "PART IV · 反杠杆思维 vs 晨间 1 小时", score: levScore, desc: levScore >= 80 ? "敢于试错，稳定推进清晨 1 小时与睡后杠杆" : (levScore >= 50 ? "理解杠杆，但执行断档或产品/流量缺一边" : "习惯等指令、按工时换钱，留给自己的时间接近 0") }
+            ];
+
+            var barsContainer = document.getElementById('dimension-bars-container');
+            barsContainer.innerHTML = '';
+            dims.forEach(function(d) {
+                var card = document.createElement('div');
+                card.style.padding = "1rem 1.15rem";
+                card.style.borderRadius = "14px";
+                card.style.background = "#FAF7F0";
+                card.style.border = "1.5px solid #DFD5BE";
+
+                card.innerHTML =
+                    '<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.4rem;">' +
+                        '<span class="mono" style="font-size:12px; font-weight:700; color:#141311;">' + d.name + '</span>' +
+                        '<span class="mono" style="font-size:13px; font-weight:800; color:#1F3A5F;">' + d.score + '分</span>' +
+                    '</div>' +
+                    '<div style="width:100%; height:6px; background:#EFE7D2; border-radius:9999px; overflow:hidden; margin-bottom:0.45rem;">' +
+                        '<div style="width:' + d.score + '%; height:100%; background:#1F3A5F; transition: width 0.5s ease;"></div>' +
+                    '</div>' +
+                    '<div style="font-size:11px; color:#7E766A;">' + d.desc + '</div>';
+                barsContainer.appendChild(card);
+            });
+
+            var roadmapContainer = document.getElementById('roadmap-container');
+            roadmapContainer.innerHTML = '';
+            arch.roadmap.forEach(function(r) {
+                var step = document.createElement('div');
+                step.style.padding = "0.95rem 1.1rem";
+                step.style.borderRadius = "12px";
+                step.style.background = "#FFFFFF";
+                step.style.border = "1px solid #DFD5BE";
+
+                step.innerHTML =
+                    '<div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:6px; margin-bottom:0.35rem;">' +
+                        '<span class="mono" style="font-size:11px; font-weight:800; color:#1F3A5F; background:#F3EAD6; padding:2px 7px; border-radius:4px;">' + r.phase + '</span>' +
+                        '<span class="serif" style="font-size:13px; font-weight:700; color:#141311;">' + r.goal + '</span>' +
+                    '</div>' +
+                    '<p style="margin:0; font-size:0.88rem; color:#4A453D; line-height:1.55;">' + r.act + '</p>';
+                roadmapContainer.appendChild(step);
+            });
+
+            showScreen('screen-result');
+        }
+
+        function fallbackCopyText(text) {
+            var ta = document.createElement('textarea');
+            ta.value = text;
+            ta.style.position = 'fixed';
+            ta.style.top = '-9999px';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.focus();
+            ta.select();
+            var ok = false;
+            try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+            document.body.removeChild(ta);
+            return ok;
+        }
+
+        function copyResultText() {
+            if (!latestReportData) return;
+            var d = latestReportData;
+            var liveUrl = (window.location && /^https?:/.test(window.location.protocol))
+                ? window.location.href.split('#')[0].split('?')[0]
+                : "https://zxyisgreat.github.io/deep-work/";
+            var lines = [
+                "【KOE LABS · 每天清晨 1 小时深度工作与高杠杆自测】",
+                "原著理论：Dan Koe (@thedankoe) | 制作出品：梭哈.AI (@SUOHA_AI)",
+                "────────────────────────",
+                "深度工作与杠杆指数：" + d.overallScore + " / 100 (" + d.arch.badge + ")",
+                "诊断状态：" + d.arch.tag + " - " + d.arch.title,
+                "",
+                "📊 原文 4 大章节维度得分：",
+                "• PART I · 忙碌幻觉 vs 创造力：" + d.busyScore + "分",
+                "• PART II · 雇员故障 vs 手艺人回归：" + d.craftScore + "分",
+                "• PART III · 分心陷阱 vs 毕生志业：" + d.workScore + "分",
+                "• PART IV · 反杠杆思维 vs 晨间 1 小时：" + d.levScore + "分",
+                "",
+                "☀️ 明天早上第 1 小时指令：" + d.morningDirective,
+                "",
+                "在线自测：" + liveUrl
+            ];
+            var text = lines.join("\n");
+
+            var btn = document.getElementById('btn-copy-result');
+            var notifyCopied = function() {
+                showToast("✓ 诊断结果已复制到剪贴板！可直接分享");
+                if (btn) {
+                    var orig = btn.innerHTML;
+                    btn.innerHTML = "<span>已复制到剪贴板 ✓</span>";
+                    setTimeout(function() { btn.innerHTML = orig; }, 2200);
+                }
+            };
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(notifyCopied).catch(function() {
+                    if (fallbackCopyText(text)) notifyCopied();
+                    else showToast("复制受限，请尝试生成并下载高清海报");
+                });
+            } else {
+                if (fallbackCopyText(text)) notifyCopied();
+                else showToast("复制受限，请尝试生成并下载高清海报");
+            }
+        }
+
+        function generateAndShowPoster() {
+            if (!latestReportData) return;
+            var d = latestReportData;
+            var btn = document.getElementById('btn-gen-poster');
+            var oldHtml = btn ? btn.innerHTML : "";
+            if (btn) btn.innerHTML = "<span>正在渲染 1080P 协议海报... ⏳</span>";
+
+            var W = 1080;
+            var canvas = document.createElement('canvas');
+            canvas.width = W;
+            var ctx = canvas.getContext('2d');
+
+            function wrapText(context, text, maxWidth) {
+                var words = text.split('');
+                var lines = [];
+                var currentLine = '';
+                for (var i = 0; i < words.length; i++) {
+                    var testLine = currentLine + words[i];
+                    var metrics = context.measureText(testLine);
+                    if (metrics.width > maxWidth && i > 0) {
+                        lines.push(currentLine);
+                        currentLine = words[i];
+                    } else {
+                        currentLine = testLine;
+                    }
+                }
+                lines.push(currentLine);
+                return lines;
+            }
+
+            function drawParas(context, lines, x, y, lineHeight) {
+                var curY = y;
+                for (var i = 0; i < lines.length; i++) {
+                    context.fillText(lines[i], x, curY);
+                    curY += lineHeight;
+                }
+                return curY;
+            }
+
+            function drawRoundRect(context, x, y, width, height, radius, fillStyle, strokeStyle, lineWidth) {
+                context.beginPath();
+                context.moveTo(x + radius, y);
+                context.lineTo(x + width - radius, y);
+                context.quadraticCurveTo(x + width, y, x + width, y + radius);
+                context.lineTo(x + width, y + height - radius);
+                context.quadraticCurveTo(x + width, y + height, x + width - radius, y + height);
+                context.lineTo(x + radius, y + height);
+                context.quadraticCurveTo(x, y + height, x, y + height - radius);
+                context.lineTo(x, y + radius);
+                context.quadraticCurveTo(x, y, x + radius, y);
+                context.closePath();
+                if (fillStyle) { context.fillStyle = fillStyle; context.fill(); }
+                if (strokeStyle) { context.strokeStyle = strokeStyle; context.lineWidth = lineWidth || 1; context.stroke(); }
+            }
+
+            function drawCircleAvatar(context, img, cx, cy, r, fallbackText, fallbackBg) {
+                context.save();
+                context.beginPath();
+                context.arc(cx, cy, r, 0, Math.PI * 2);
+                context.closePath();
+                context.clip();
+                if (img && img.complete && img.naturalWidth > 0) {
+                    try {
+                        context.drawImage(img, cx - r, cy - r, r * 2, r * 2);
+                    } catch (e) {
+                        context.fillStyle = fallbackBg || "#141311";
+                        context.fill();
+                        context.fillStyle = "#FAF7F0";
+                        context.font = "bold " + Math.round(r * 0.9) + "px sans-serif";
+                        context.textAlign = "center";
+                        context.textBaseline = "middle";
+                        context.fillText(fallbackText, cx, cy);
+                    }
+                } else {
+                    context.fillStyle = fallbackBg || "#141311";
+                    context.fill();
+                    context.fillStyle = "#FAF7F0";
+                    context.font = "bold " + Math.round(r * 0.9) + "px sans-serif";
+                    context.textAlign = "center";
+                    context.textBaseline = "middle";
+                    context.fillText(fallbackText, cx, cy);
+                }
+                context.restore();
+                context.beginPath();
+                context.arc(cx, cy, r, 0, Math.PI * 2);
+                context.strokeStyle = "#141311";
+                context.lineWidth = 2.5;
+                context.stroke();
+            }
+
+            var innerW = W - 152;
+            ctx.font = "bold 42px 'Songti SC', 'Noto Serif SC', serif";
+            var heroTitleLines = wrapText(ctx, d.arch.title, innerW - 240);
+            ctx.font = "21px 'PingFang SC', sans-serif";
+            var heroDescLines = wrapText(ctx, d.arch.desc, innerW - 60);
+
+            ctx.font = "20px 'PingFang SC', sans-serif";
+            var directiveLines = wrapText(ctx, d.morningDirective, innerW - 60);
+
+            var rmapLines = [];
+            d.arch.roadmap.forEach(function(r) {
+                ctx.font = "19px 'PingFang SC', sans-serif";
+                var lines = wrapText(ctx, r.act, innerW - 60);
+                rmapLines.push({ phase: r.phase, goal: r.goal, lines: lines, h: 48 + lines.length * 28 });
+            });
+
+            var sec1H = 120;
+            var heroBodyOffset = Math.max(32 + 70 + heroTitleLines.length * 52 + 18, 206);
+            var sec2H = heroBodyOffset + heroDescLines.length * 34 + 34;
+            var sec3H = 82 + directiveLines.length * 30;
+            var sec4H = 250;
+            var sec5H = 95;
+            rmapLines.forEach(function(r) { sec5H += (r.h + 16); });
+            var footerH = 100;
+
+            var totalH = 80 + sec1H + 30 + sec2H + 28 + sec3H + 28 + sec4H + 28 + sec5H + 30 + footerH + 40;
+            if (totalH < 1920) totalH = 1920;
+            canvas.height = totalH;
+
+            function buildPosterDataURL(useImages) {
+                ctx.fillStyle = "#FAF7F0";
+                ctx.fillRect(0, 0, W, totalH);
+
+                ctx.strokeStyle = "rgba(223, 213, 190, 0.4)";
+                ctx.lineWidth = 1;
+                for (var x = 0; x <= W; x += 36) {
+                    ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, totalH); ctx.stroke();
+                }
+                for (var y = 0; y <= totalH; y += 36) {
+                    ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke();
+                }
+
+                ctx.strokeStyle = "#141311";
+                ctx.lineWidth = 4;
+                ctx.strokeRect(36, 36, W - 72, totalH - 72);
+
+                var curY = 76;
+                drawRoundRect(ctx, 76, curY, innerW, 100, 20, "#FFFFFF", "#141311", 2);
+
+                if (useImages) drawCircleAvatar(ctx, preloadedDanImg, 126, curY + 50, 32, "Dan", "#141311");
+                else drawCircleAvatar(ctx, null, 126, curY + 50, 32, "Dan", "#141311");
+
+                ctx.textAlign = "left";
+                ctx.textBaseline = "middle";
+                ctx.fillStyle = "#1F3A5F";
+                ctx.font = "bold 16px monospace";
+                ctx.fillText("KOE LABS · MODEL 05 · DAN KOE (@thedankoe)", 176, curY + 36);
+                ctx.fillStyle = "#141311";
+                ctx.font = "bold 21px 'PingFang SC', sans-serif";
+                ctx.fillText("1-HOUR DEEP WORK · 晨间 1 小时协议", 176, curY + 66);
+
+                drawRoundRect(ctx, W - 76 - 320, curY + 12, 308, 76, 16, "#F3EAD6", "#D8C9A8", 1.5);
+                if (useImages) drawCircleAvatar(ctx, preloadedSuohaImg, W - 76 - 280, curY + 50, 26, "梭", "#C84B28");
+                else drawCircleAvatar(ctx, null, W - 76 - 280, curY + 50, 26, "梭", "#C84B28");
+
+                ctx.fillStyle = "#7E766A";
+                ctx.font = "bold 13px monospace";
+                ctx.fillText("TOOL BUILT BY 制作出品", W - 76 - 240, curY + 38);
+                ctx.fillStyle = "#141311";
+                ctx.font = "bold 20px 'PingFang SC', sans-serif";
+                ctx.fillText("梭哈.AI @SUOHA_AI", W - 76 - 240, curY + 64);
+
+                curY += 130;
+
+                drawRoundRect(ctx, 76, curY, innerW, sec2H - 30, 24, "#F3EAD6", "#141311", 2.5);
+
+                var scoreCardW = 200;
+                var scoreCardX = W - 76 - scoreCardW - 24;
+                drawRoundRect(ctx, scoreCardX, curY + 24, scoreCardW, 160, 20, "#FFFFFF", "#141311", 2.5);
+                ctx.textAlign = "center";
+                ctx.fillStyle = "#7E766A";
+                ctx.font = "bold 13px monospace";
+                ctx.fillText("DEEP WORK INDEX", scoreCardX + scoreCardW / 2, curY + 52);
+                ctx.fillStyle = "#1F3A5F";
+                ctx.font = "bold 68px 'Songti SC', serif";
+                ctx.fillText(d.overallScore, scoreCardX + scoreCardW / 2, curY + 118);
+                ctx.fillStyle = "#141311";
+                ctx.font = "bold 14px 'PingFang SC', sans-serif";
+                ctx.fillText("12题深度工作全景测算", scoreCardX + scoreCardW / 2, curY + 160);
+                ctx.textAlign = "left";
+
+                var leftBadgeY = curY + 32;
+                ctx.font = "bold 16px 'PingFang SC', sans-serif";
+                var tagW = ctx.measureText(d.arch.tag).width + 28;
+                drawRoundRect(ctx, 106, leftBadgeY, tagW, 36, 8, "#1F3A5F", null);
+                ctx.fillStyle = "#FFFFFF";
+                ctx.fillText(d.arch.tag, 120, leftBadgeY + 18);
+
+                var badgeW = ctx.measureText(d.arch.badge).width + 28;
+                drawRoundRect(ctx, 106 + tagW + 10, leftBadgeY, badgeW, 36, 8, "#FFFFFF", "#DFD5BE", 1.5);
+                ctx.fillStyle = "#1F3A5F";
+                ctx.fillText(d.arch.badge, 106 + tagW + 24, leftBadgeY + 18);
+
+                ctx.fillStyle = "#141311";
+                ctx.font = "bold 40px 'Songti SC', 'Noto Serif SC', serif";
+                drawParas(ctx, heroTitleLines, 106, leftBadgeY + 70, 52);
+
+                ctx.fillStyle = "#4A453D";
+                ctx.font = "21px 'PingFang SC', sans-serif";
+                drawParas(ctx, heroDescLines, 106, curY + heroBodyOffset, 34);
+
+                curY += (sec2H - 12);
+
+                drawRoundRect(ctx, 76, curY, innerW, sec3H - 18, 18, "#EEF3F8", "#1F3A5F", 2);
+                ctx.fillStyle = "#1F3A5F";
+                ctx.font = "bold 20px 'PingFang SC', sans-serif";
+                ctx.fillText("☀️ 明天早上第 1 小时指令（Dan Koe 原文二选一法则）：", 106, curY + 34);
+
+                ctx.fillStyle = "#141311";
+                ctx.font = "19.5px 'PingFang SC', sans-serif";
+                drawParas(ctx, directiveLines, 106, curY + 74, 30);
+
+                curY += sec3H + 6;
+
+                drawRoundRect(ctx, 76, curY, innerW, 230, 20, "#FFFFFF", "#141311", 2);
+                ctx.fillStyle = "#1F3A5F";
+                ctx.font = "bold 18px monospace";
+                ctx.fillText("📊 原文 4 大章节维度得分分解 (PART I ~ PART IV · 12 题)", 106, curY + 34);
+
+                var barGridY = curY + 68;
+                var dimsPoster = [
+                    { name: "PART I 忙碌幻觉 vs 创造力", score: d.busyScore },
+                    { name: "PART II 雇员故障 vs 手艺人", score: d.craftScore },
+                    { name: "PART III 分心陷阱 vs 毕生志业", score: d.workScore },
+                    { name: "PART IV 反杠杆 vs 晨间1小时", score: d.levScore }
+                ];
+
+                dimsPoster.forEach(function(dim, idx) {
+                    var col = idx % 2;
+                    var row = Math.floor(idx / 2);
+                    var bx = 106 + col * (innerW / 2 - 20);
+                    var by = barGridY + row * 70;
+                    var bwidth = (innerW / 2 - 50);
+
+                    ctx.fillStyle = "#141311";
+                    ctx.font = "bold 16px 'PingFang SC', sans-serif";
+                    ctx.fillText(dim.name, bx, by);
+
+                    ctx.textAlign = "right";
+                    ctx.fillStyle = "#1F3A5F";
+                    ctx.font = "bold 17px monospace";
+                    ctx.fillText(dim.score + "分", bx + bwidth, by);
+                    ctx.textAlign = "left";
+
+                    drawRoundRect(ctx, bx, by + 12, bwidth, 10, 5, "#EFE7D2", null);
+                    drawRoundRect(ctx, bx, by + 12, bwidth * (dim.score / 100), 10, 5, "#1F3A5F", null);
+                });
+
+                curY += 256;
+
+                drawRoundRect(ctx, 76, curY, innerW, sec5H - 20, 24, "#F3EAD6", "#141311", 2.5);
+                ctx.fillStyle = "#1F3A5F";
+                ctx.font = "bold 20px monospace";
+                ctx.fillText("🚀 DAN KOE「1-1-1-1 协议」365 小时落地路线图", 106, curY + 36);
+
+                var curRoadY = curY + 74;
+                rmapLines.forEach(function(r) {
+                    drawRoundRect(ctx, 106, curRoadY, innerW - 60, r.h, 14, "#FFFFFF", "#D8C9A8", 1.5);
+                    drawRoundRect(ctx, 126, curRoadY + 12, 130, 26, 6, "#1F3A5F", null);
+                    ctx.fillStyle = "#FFFFFF";
+                    ctx.font = "bold 12px monospace";
+                    ctx.fillText(r.phase, 136, curRoadY + 25);
+
+                    ctx.fillStyle = "#141311";
+                    ctx.font = "bold 19px 'PingFang SC', sans-serif";
+                    ctx.fillText(r.goal, 275, curRoadY + 25);
+
+                    ctx.fillStyle = "#4A453D";
+                    ctx.font = "18px 'PingFang SC', sans-serif";
+                    drawParas(ctx, r.lines, 126, curRoadY + 58, 28);
+
+                    curRoadY += (r.h + 16);
+                });
+
+                var footerY = totalH - 80;
+                ctx.beginPath(); ctx.moveTo(76, footerY); ctx.lineTo(W - 76, footerY);
+                ctx.strokeStyle = "#DFD5BE"; ctx.lineWidth = 1.5; ctx.stroke();
+
+                var posterHostUrl = (window.location && /^https?:/.test(window.location.protocol))
+                    ? (window.location.host + window.location.pathname)
+                    : "zxyisgreat.github.io/deep-work/";
+                ctx.fillStyle = "#7E766A";
+                ctx.font = "16px 'PingFang SC', sans-serif";
+                ctx.fillText("KOE LABS · Dan Koe 思想模型开源实验室 | 免费在线自测：" + posterHostUrl, 76, footerY + 32);
+                ctx.textAlign = "right";
+                ctx.fillText("制作出品：梭哈.AI @SUOHA_AI (DYOR)", W - 76, footerY + 32);
+                ctx.textAlign = "left";
+
+                return canvas.toDataURL("image/png");
+            }
+
+            try {
+                generatedPosterDataURL = buildPosterDataURL(true);
+            } catch (err) {
+                generatedPosterDataURL = buildPosterDataURL(false);
+            }
+
+            if (btn) btn.innerHTML = oldHtml;
+            var previewImg = document.getElementById('poster-preview-img');
+            if (previewImg) previewImg.src = generatedPosterDataURL;
+            var modal = document.getElementById('poster-modal');
+            if (modal) modal.classList.remove('hidden');
+        }
+
+        function closePosterModal() {
+            var modal = document.getElementById('poster-modal');
+            if (modal) modal.classList.add('hidden');
+        }
+
+        function triggerPosterDownload() {
+            if (!generatedPosterDataURL) return;
+            var link = document.createElement('a');
+            var d = latestReportData || { overallScore: 88, arch: { id: "DEEP_WORK_BUILDER" } };
+            link.download = "KOE_LABS_1HOUR_DEEP_WORK_12Q_" + d.arch.id + "_" + d.overallScore + "分.png";
+            link.href = generatedPosterDataURL;
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            showToast("✓ 1080P 高清海报已开始下载");
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            var navAvatarDan = document.getElementById('avatar-dan-img');
+            if (navAvatarDan) navAvatarDan.src = AVATAR_DANKOE;
+
+            var navAvatarSuoha = document.getElementById('avatar-suoha-img');
+            if (navAvatarSuoha) navAvatarSuoha.src = AVATAR_SUOHA;
+
+            var btnStart = document.getElementById('btn-start-quiz');
+            if (btnStart) btnStart.onclick = startAssessment;
+
+            var btnReset = document.getElementById('btn-nav-reset');
+            if (btnReset) btnReset.onclick = resetToHome;
+
+            var btnResultReset = document.getElementById('btn-result-reset');
+            if (btnResultReset) btnResultReset.onclick = resetToHome;
+
+            var btnHomeLogo = document.getElementById('nav-home-logo');
+            if (btnHomeLogo) btnHomeLogo.onclick = resetToHome;
+
+            var btnPrev = document.getElementById('btn-prev-q');
+            if (btnPrev) btnPrev.onclick = prevQuestion;
+
+            var btnPoster = document.getElementById('btn-gen-poster');
+            if (btnPoster) btnPoster.onclick = generateAndShowPoster;
+
+            var btnCopy = document.getElementById('btn-copy-result');
+            if (btnCopy) btnCopy.onclick = copyResultText;
+
+            var btnCloseX = document.getElementById('btn-close-modal-x');
+            if (btnCloseX) btnCloseX.onclick = closePosterModal;
+
+            var btnCloseCancel = document.getElementById('btn-close-modal-cancel');
+            if (btnCloseCancel) btnCloseCancel.onclick = closePosterModal;
+
+            var btnDownload = document.getElementById('btn-download-poster');
+            if (btnDownload) btnDownload.onclick = triggerPosterDownload;
+
+            var modalBackdrop = document.getElementById('poster-modal');
+            if (modalBackdrop) {
+                modalBackdrop.addEventListener('click', function(e) {
+                    if (e.target === modalBackdrop) closePosterModal();
+                });
+            }
+
+            document.addEventListener('keydown', function(e) {
+                var modal = document.getElementById('poster-modal');
+                if (modal && !modal.classList.contains('hidden')) {
+                    if (e.key === 'Escape') closePosterModal();
+                    return;
+                }
+                var quizScreen = document.getElementById('screen-quiz');
+                if (quizScreen && !quizScreen.classList.contains('hidden')) {
+                    var k = e.key.toUpperCase();
+                    if (k === '1' || k === 'A') selectOption(0);
+                    else if (k === '2' || k === 'B') selectOption(1);
+                    else if (k === '3' || k === 'C') selectOption(2);
+                    else if (k === '4' || k === 'D') selectOption(3);
+                    else if (e.key === 'ArrowLeft') prevQuestion();
+                }
+            });
+        });
+    </script>
+</body>
+</html>
